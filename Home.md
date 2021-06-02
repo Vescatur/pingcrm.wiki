@@ -1,7 +1,7 @@
 Welcome to the pingcrm wiki!
  Does this work?
 
-#Introduction
+# Introduction
 - where it comes from
 - its size
 - its relevance
