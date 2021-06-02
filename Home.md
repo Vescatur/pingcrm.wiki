@@ -22,6 +22,7 @@ Welcome to the pingcrm wiki!
 
 # Management system
 - [Linear](https://linear.app/) for project management
+- [Sentry](https://sentry.io) for bug tracking & performance analysis
 
 # Workflow
 
