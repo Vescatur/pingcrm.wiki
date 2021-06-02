@@ -11,14 +11,17 @@ Welcome to the pingcrm wiki!
 # CI CD
 
 ## Version control
-- It should fur-thermore present briefly the CI/CD system,  including the build andversion control system
+- Git 
+- GitHub
 
-## Static and dynamicanalysis tools
-- It should present the static and dynamicanalysis tools that will integrated
+## Static and dynamic analysis tools
+
+- [Psalm](https://psalm.dev) as a static type checker
+- [Php Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) as a linter
 
 
 # Management system
-- as well as the linked manage-ment systems.
+- [Linear](https://linear.app/) for project management
 
 # Workflow
 
