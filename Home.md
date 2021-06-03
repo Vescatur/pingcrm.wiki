@@ -1,7 +1,6 @@
-Welcome to the pingcrm wiki!
- Does this work?
-
 # Introduction
+PingCRM is a demo application to illustrate how [Inertia.js](https://inertiajs.com/) works. Inertia allows you to create fully client-side rendered, single-page apps, without much of the complexity that comes with modern SPAs. It does this by leveraging existing server-side frameworks. The size of this repository consist of ~23.7k lines of code and the languages used are PHP (67.5%), Vue (31.7%), other (0.8%)
+
 - where it comes from
 - its size
 - its relevance
